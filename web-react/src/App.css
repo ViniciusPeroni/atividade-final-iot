@@ -1,0 +1,72 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #172b40;
+  background: #f4f6f9;
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.topo {
+  background: #12365c;
+  color: #fff;
+  padding: 24px;
+  text-align: center;
+}
+
+.conteudo {
+  width: min(100%, 900px);
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.botao-principal {
+  min-height: 48px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: #164e82;
+  color: #fff;
+  cursor: pointer;
+}
+
+.botao-principal:hover { background: #12365c; }
+.botao-principal:disabled { opacity: 0.65; cursor: not-allowed; }
+
+/* Indica claramente o foco durante a navegação pelo teclado */
+:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 4px;
+}
+
+.atalho {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  transform: translateY(-200%);
+  padding: 12px;
+  background: #fff;
+  color: #12365c;
+  z-index: 10;
+}
+.atalho:focus { transform: translateY(0); }
+
+.mensagem { color: #334155; }
+
+@media (max-width: 480px) {
+  .conteudo { padding: 12px; }
+  .card { padding: 16px; }
+  .botao-principal { width: 100%; }
+}
