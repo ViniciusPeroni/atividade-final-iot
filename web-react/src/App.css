@@ -65,6 +65,27 @@ body { margin: 0; }
 
 .mensagem { color: #334155; }
 
+.aviso { color: #7f1d1d; font-weight: bold; }
+
+.formulario-limite {
+  margin-top: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.formulario-limite label { font-weight: bold; }
+
+.formulario-limite input {
+  min-height: 48px;
+  padding: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #172b40;
+  background: #fff;
+  border: 2px solid #64748b;
+  border-radius: 8px;
+}
+
 @media (max-width: 480px) {
   .conteudo { padding: 12px; }
   .card { padding: 16px; }

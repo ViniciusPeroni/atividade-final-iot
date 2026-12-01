@@ -19,6 +19,18 @@ const adafruitApi = {
 
   // Consulta a última leitura do LDR
   getLuminosidade: () => api.get("luminosidade/data/last"),
+
+  // Publica o modo automático
+  setModoAutomatico: (modo) => api.post("modoautomatico/data", modo),
+
+  // Consulta o último modo automático
+  getModoAutomatico: () => api.get("modoautomatico/data/last"),
+
+  // Publica o limite de luz
+  setLimiteLuz: (limite) => api.post("limiteluz/data", limite),
+
+  // Consulta o último limite de luz
+  getLimiteLuz: () => api.get("limiteluz/data/last"),
 };
 
 export default adafruitApi;
