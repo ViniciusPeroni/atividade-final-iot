@@ -1,7 +1,7 @@
 :root {
   font-family: Arial, Helvetica, sans-serif;
   color: #172b40;
-  background: #f4f6f9;
+  background: #fff;
   line-height: 1.6;
 }
 
@@ -9,46 +9,42 @@
 body { margin: 0; }
 
 .topo {
-  background: #12365c;
-  color: #fff;
-  padding: 24px;
-  text-align: center;
+  padding: 16px;
+  border-bottom: 1px solid #999;
 }
+
+.topo h1 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.topo p { margin: 0; }
 
 .conteudo {
-  width: min(100%, 900px);
+  max-width: 800px;
   margin: 0 auto;
-  padding: 24px;
-  display: grid;
-  gap: 20px;
+  padding: 16px;
 }
 
-.card {
-  background: #fff;
-  border: 1px solid #cbd5e1;
-  border-radius: 12px;
-  padding: 24px;
-}
+.card { margin-bottom: 24px; }
 
 .botao-principal {
-  min-height: 48px;
-  padding: 12px 24px;
+  padding: 8px 16px;
   font-size: 1rem;
-  font-weight: bold;
-  border: 2px solid transparent;
-  border-radius: 8px;
   background: #164e82;
   color: #fff;
+  border: 1px solid #164e82;
   cursor: pointer;
 }
 
-.botao-principal:hover { background: #12365c; }
-.botao-principal:disabled { opacity: 0.65; cursor: not-allowed; }
+.botao-principal:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
 
-/* Indica claramente o foco durante a navegação pelo teclado */
 :focus-visible {
   outline: 3px solid #111827;
-  outline-offset: 4px;
+  outline-offset: 2px;
 }
 
 .atalho {
@@ -56,38 +52,24 @@ body { margin: 0; }
   top: 8px;
   left: 8px;
   transform: translateY(-200%);
-  padding: 12px;
+  padding: 8px;
   background: #fff;
-  color: #12365c;
-  z-index: 10;
 }
+
 .atalho:focus { transform: translateY(0); }
 
-.mensagem { color: #334155; }
+.formulario-limite { margin-top: 8px; }
 
-.aviso { color: #7f1d1d; font-weight: bold; }
-
-.formulario-limite {
-  margin-top: 16px;
-  display: grid;
-  gap: 8px;
+.formulario-limite label {
+  display: block;
+  margin-bottom: 4px;
 }
-
-.formulario-limite label { font-weight: bold; }
 
 .formulario-limite input {
-  min-height: 48px;
-  padding: 12px;
-  font-family: inherit;
+  width: 120px;
+  padding: 8px;
+  margin-bottom: 8px;
   font-size: 1rem;
-  color: #172b40;
-  background: #fff;
-  border: 2px solid #64748b;
-  border-radius: 8px;
 }
 
-@media (max-width: 480px) {
-  .conteudo { padding: 12px; }
-  .card { padding: 16px; }
-  .botao-principal { width: 100%; }
-}
+.mensagem { margin-top: 8px; }

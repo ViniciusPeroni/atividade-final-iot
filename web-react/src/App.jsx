@@ -159,7 +159,7 @@ function App() {
           <p>{modoAutomatico === true ? "Comando manual indisponível no modo automático." : estadoLed === null ? "Aguardando sincronização." : estadoLed ? "Pressione para desligar." : "Pressione para ligar."}</p>
 
           {modoAutomatico === true && (
-            <p id="motivo-manual" className="aviso">
+            <p id="motivo-manual">
               Modo automático ativo: o LED é controlado pela ESP32 conforme a luminosidade. Desative o modo automático para usar o controle manual.
             </p>
           )}

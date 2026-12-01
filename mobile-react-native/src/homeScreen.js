@@ -145,7 +145,7 @@ const HomeScreen = () => {
         color="#164E82"
       />
       {modoAutomatico === true && (
-        <Text style={styles.aviso}>
+        <Text style={styles.texto}>
           Modo automático ativo: o LED é controlado pela ESP32 conforme a luminosidade. Desative o modo automático para usar o controle manual.
         </Text>
       )}
@@ -188,22 +188,17 @@ const HomeScreen = () => {
 };
 
 const styles = StyleSheet.create({
-  container: { flexGrow: 1, justifyContent: "center", padding: 24, gap: 16, backgroundColor: "#F4F6F9" },
-  titulo: { fontSize: 24, fontWeight: "bold", color: "#172B40" },
-  subtitulo: { fontSize: 20, fontWeight: "bold", color: "#172B40", marginTop: 8 },
-  texto: { fontSize: 18, color: "#172B40" },
+  container: { padding: 16, gap: 8 },
+  titulo: { fontSize: 20, fontWeight: "bold" },
+  subtitulo: { fontSize: 18, fontWeight: "bold", marginTop: 16 },
+  texto: { fontSize: 16 },
   entrada: {
-    minHeight: 48,
-    paddingHorizontal: 12,
-    fontSize: 18,
-    color: "#172B40",
-    backgroundColor: "#FFFFFF",
-    borderWidth: 2,
-    borderColor: "#64748B",
-    borderRadius: 8,
+    borderWidth: 1,
+    borderColor: "#999999",
+    padding: 8,
+    fontSize: 16,
   },
-  aviso: { fontSize: 16, color: "#7F1D1D", fontWeight: "bold" },
-  mensagem: { fontSize: 16, color: "#334155" },
+  mensagem: { fontSize: 16, marginTop: 16 },
 });
 
 export default HomeScreen;
